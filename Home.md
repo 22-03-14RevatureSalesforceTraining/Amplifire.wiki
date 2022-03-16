@@ -16,11 +16,11 @@ Desiree
 * Today - 
 
 Quan
-* Roadblocks - None
-* Yesterday - Git and GitHub Basics
-* Today - Froggy and Quiz
-
-Austin
 * Roadblocks - 
 * Yesterday - 
 * Today - 
+
+Austin
+* Roadblocks - None
+* Yesterday - Research CSS terms
+* Today - Start Git and Github basics
