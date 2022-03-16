@@ -11,9 +11,9 @@ Adam
 * Today - Finish Git and Github basics and Flexbox Froggy
 
 Desiree
-* Roadblocks - 
-* Yesterday - 
-* Today - 
+* Roadblocks - planning a funeral while trying to stay focused on work.
+* Yesterday - Finished setting up admin, adp, and rev pro. Researched list of CSS properties
+* Today - flexbox froggy, trial quiz, start git basics on trailhead
 
 Quan
 * Roadblocks - 
