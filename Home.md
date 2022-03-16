@@ -16,9 +16,9 @@ Desiree
 * Today - 
 
 Quan
-* Roadblocks - 
-* Yesterday - 
-* Today - 
+* Roadblocks - None
+* Yesterday - Git and GitHub Basics
+* Today - Froggy and Quiz
 
 Austin
 * Roadblocks - 
