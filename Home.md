@@ -24,3 +24,8 @@ Austin
 * Roadblocks - None
 * Yesterday - Research CSS terms
 * Today - Start Git and Github basics
+
+Layla
+* Roadblocks -
+* Yesterday -
+* Today -
