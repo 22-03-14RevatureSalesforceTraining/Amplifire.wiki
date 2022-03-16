@@ -16,9 +16,9 @@ Desiree
 * Today - flexbox froggy, trial quiz, start git basics on trailhead
 
 Quan
-* Roadblocks - 
-* Yesterday - 
-* Today - 
+* Roadblocks - None
+* Yesterday - Git and Github basics, CSS, Froggy
+* Today - Finish Git and Github basics and Flexbox Froggy
 
 Austin
 * Roadblocks - None
