@@ -6,9 +6,9 @@ Sam
 * Today - Git/Github basics
 
 Adam
-* Roadblocks - 
-* Yesterday - 
-* Today - 
+* Roadblocks - None
+* Yesterday - Git and Github basics on Trailhead
+* Today - Finish Git and Github basics and Flexbox Froggy
 
 Desiree
 * Roadblocks - 
