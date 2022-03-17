@@ -65,8 +65,7 @@ Jordan
 * Today - flexbox froggy, wireframes
 
 ### JS Modules Discussion:
-Splitting javascript programs into smaller parts that can be used at any time.
-We discussed how default exports worked vs named exports.
+Splitting javascript programs into smaller parts that can be used at any time. Using modules for readability and reusability. You can import it ourselves using NPM. You can have alias names for what we import. We discussed how default exports worked vs named exports.
 
 ## Daily Standup Friday, March 18th:
 
