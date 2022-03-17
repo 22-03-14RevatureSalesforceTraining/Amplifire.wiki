@@ -1,4 +1,6 @@
-Welcome to the Amplifire wiki!
+# Welcome to the Amplifire wiki!
+
+## Daily Standup Wednesday, March 16th:
 
 Sam
 * Roadblocks - None
@@ -24,6 +26,70 @@ Austin
 * Roadblocks - None
 * Yesterday - Research CSS terms
 * Today - Start Git and Github basics
+
+Layla
+* Roadblocks -
+* Yesterday -
+* Today -
+
+## Daily Standup Thursday, March 17th:
+
+Sam
+* Roadblocks -
+* Yesterday -
+* Today -
+
+Adam
+* Roadblocks -
+* Yesterday -
+* Today -
+
+Desiree
+* Roadblocks -
+* Yesterday -
+* Today -
+
+Quan
+* Roadblocks -
+* Yesterday -
+* Today -
+
+Austin
+* Roadblocks -
+* Yesterday -
+* Today -
+
+Layla
+* Roadblocks -
+* Yesterday -
+* Today -
+
+## Daily Standup Friday, March 18th:
+
+Sam
+* Roadblocks -
+* Yesterday -
+* Today -
+
+Adam
+* Roadblocks -
+* Yesterday -
+* Today -
+
+Desiree
+* Roadblocks -
+* Yesterday -
+* Today -
+
+Quan
+* Roadblocks -
+* Yesterday -
+* Today -
+
+Austin
+* Roadblocks -
+* Yesterday -
+* Today -
 
 Layla
 * Roadblocks -
