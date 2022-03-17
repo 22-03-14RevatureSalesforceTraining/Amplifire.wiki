@@ -35,34 +35,38 @@ Layla
 ## Daily Standup Thursday, March 17th:
 
 Sam
-* Roadblocks -
-* Yesterday -
-* Today -
+* Roadblocks - none
+* Yesterday - git and GitHub basics, js modules
+* Today - project 0 wireframes
 
 Adam
-* Roadblocks - None
-* Yesterday - Finished Git and GitHub basics, finished Flexbox Froggy, researched JS modules
-* Today - Finish wireframe for project 0, research CSS terms
+* Roadblocks - none
+* Yesterday - flexbox froggy, git & github basics, JS modules
+* Today - project 0 wireframes
 
 Desiree
-* Roadblocks -
-* Yesterday -
-* Today -
+* Roadblocks - none
+* Yesterday - Flexbox Froggy, js Modules, and CSS terms
+* Today - project 0 wireframes
 
 Quan
-* Roadblocks - None
-* Yesterday - Finished Git and GitHub Basic and Froggy, Completed Research on Module
-* Today - Start on WireFrame
+* Roadblocks - none
+* Yesterday - flexbox froggy, git & GitHub basics, JS modules
+* Today - project 0 wireframes
 
 Austin
-* Roadblocks -
-* Yesterday -
-* Today -
+* Roadblocks - none
+* Yesterday - flexbox froggy, Css terms
+* Today - submit project 0 wireframes, git and GitHub basics
 
-Layla
-* Roadblocks -
-* Yesterday -
-* Today -
+Jordan
+* Roadblocks - none
+* Yesterday - worked on git and git hub basics, studied JS functions and basics
+* Today - flexbox froggy, wireframes
+
+### JS Modules Discussion:
+Splitting javascript programs into smaller parts that can be used at any time.
+We discussed how default exports worked vs named exports.
 
 ## Daily Standup Friday, March 18th:
 
@@ -91,7 +95,7 @@ Austin
 * Yesterday -
 * Today -
 
-Layla
+Jordan
 * Roadblocks -
 * Yesterday -
 * Today -
