@@ -50,9 +50,9 @@ Desiree
 * Today -
 
 Quan
-* Roadblocks -
-* Yesterday -
-* Today -
+* Roadblocks - None
+* Yesterday - Finished Git and GitHub Basic and Froggy, Completed Research on Module
+* Today - Start on WireFrame
 
 Austin
 * Roadblocks -
