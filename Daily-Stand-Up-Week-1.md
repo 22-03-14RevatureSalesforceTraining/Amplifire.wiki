@@ -40,9 +40,9 @@ Sam
 * Today -
 
 Adam
-* Roadblocks -
-* Yesterday -
-* Today -
+* Roadblocks - None
+* Yesterday - Finished Git and GitHub basics, finished Flexbox Froggy, researched JS modules
+* Today - Finish wireframe for project 0, research CSS terms
 
 Desiree
 * Roadblocks -
