@@ -70,9 +70,9 @@ Sam
 * Today -
 
 Adam
-* Roadblocks -
-* Yesterday -
-* Today -
+* Roadblocks - none
+* Yesterday - Did Project 0 wireframe and researched ARIA in HTML
+* Today - Start Project 0
 
 Desiree
 * Roadblocks -
