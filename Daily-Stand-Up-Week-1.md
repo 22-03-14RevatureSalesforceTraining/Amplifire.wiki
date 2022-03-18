@@ -80,9 +80,9 @@ Desiree
 * Today -
 
 Quan
-* Roadblocks -
-* Yesterday -
-* Today -
+* Roadblocks - Revature Timesheet
+* Yesterday - Research on ARIA, completed WIREFRAME
+* Today - Working on project 0
 
 Austin
 * Roadblocks -
