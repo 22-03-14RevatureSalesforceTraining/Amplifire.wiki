@@ -27,11 +27,6 @@ Austin
 * Yesterday - Research CSS terms
 * Today - Start Git and Github basics
 
-Layla
-* Roadblocks -
-* Yesterday -
-* Today -
-
 ## Daily Standup Thursday, March 17th:
 
 Sam
