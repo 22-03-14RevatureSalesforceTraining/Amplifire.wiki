@@ -85,9 +85,9 @@ Quan
 * Today - Working on project 0
 
 Austin
-* Roadblocks -
-* Yesterday -
-* Today -
+* Roadblocks - None
+* Yesterday - Finished Git and Github basics badge, research on ARIA, completed wireframe
+* Today - Clone the group repo, and work on Project 0
 
 Jordan
 * Roadblocks - Configuring terminal
