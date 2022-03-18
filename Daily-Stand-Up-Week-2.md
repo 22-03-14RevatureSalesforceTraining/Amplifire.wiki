@@ -1,4 +1,4 @@
-# Team Apmplifire Allstars Wiki - Week 2
+# Team Amplifire Allstars Wiki - Week 2
 
 ## Daily Standup Monday, March 21st:
 
