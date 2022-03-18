@@ -90,8 +90,8 @@ Austin
 * Today -
 
 Jordan
-* Roadblocks -
-* Yesterday -
-* Today -
+* Roadblocks - Configuring terminal
+* Yesterday - Finished flexbox froggy, submitted wireframe, researched JavaScript
+* Today - Working on project 0, more JavaScript research
 
 ### Aria Discussion
