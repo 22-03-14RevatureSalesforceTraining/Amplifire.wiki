@@ -18,9 +18,9 @@ Desiree
 * Today -
 
 Quan
-* Roadblocks -
-* Yesterday -
-* Today -
+* Roadblocks - None
+* Yesterday - Finished Project 0.
+* Today - Prepare for Project 0, take quizzes.
 
 Austin
 * Roadblocks -
