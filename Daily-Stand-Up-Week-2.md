@@ -8,9 +8,9 @@ Sam
 * Today -
 
 Adam
-* Roadblocks -
-* Yesterday -
-* Today -
+* Roadblocks - None
+* Yesterday - Worked on Project 0
+* Today - Finish Project 0, take quizzes
 
 Desiree
 * Roadblocks -
