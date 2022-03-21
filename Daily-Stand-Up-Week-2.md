@@ -3,9 +3,9 @@
 ## Daily Standup Monday, March 21st:
 
 Sam
-* Roadblocks -
-* Yesterday -
-* Today -
+* Roadblocks - CSS style link
+* Yesterday - Worked on Project 0
+* Today - Prepare for 1 on 1, finish Project 0
 
 Adam
 * Roadblocks - None
@@ -13,19 +13,24 @@ Adam
 * Today - Finish Project 0, take quizzes
 
 Desiree
-* Roadblocks -
-* Yesterday -
-* Today -
+* Roadblocks - None
+* Yesterday - Finished GitHub and GitHub basics, worked on Project 0
+* Today - Finish Project, take quizzes
 
 Quan
 * Roadblocks - None
-* Yesterday - Finished Project 0.
-* Today - Prepare for Project 0, take quizzes.
+* Yesterday - Finished project 0
+* Today - Prepare for 1 on 1
 
 Austin
-* Roadblocks -
-* Yesterday -
-* Today -
+* Roadblocks - Knowledge about try/catch blocks
+* Yesterday - Worked on Project 0
+* Today - Do error handling and CSS in Project 0
+
+Jordan
+* Roadblocks - None
+* Yesterday - Worked on P0, got tables complete.
+* Today - Be ready for 1 on 1 and complete quizzes
 
 Jordan
 * Roadblocks - None
