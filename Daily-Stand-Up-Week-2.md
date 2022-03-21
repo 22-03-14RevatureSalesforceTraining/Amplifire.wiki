@@ -28,9 +28,9 @@ Austin
 * Today -
 
 Jordan
-* Roadblocks -
-* Yesterday -
-* Today -
+* Roadblocks - None
+* Yesterday - Worked on P0, got tables complete.
+* Today - Be ready for 1 on 1 and complete quizzes
 
 ## Daily Standup Tuesday, March 22nd:
 
