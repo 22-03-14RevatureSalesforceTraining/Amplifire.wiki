@@ -77,9 +77,9 @@ Sam
 * Today -
 
 Adam
-* Roadblocks -
-* Yesterday -
-* Today -
+* Roadblocks - Launching the salesforce playground on trailhead
+* Yesterday - Started Salesforce platform basics module
+* Today - Finish all the trailhead badges, start looking at project 1
 
 Desiree
 * Roadblocks -
