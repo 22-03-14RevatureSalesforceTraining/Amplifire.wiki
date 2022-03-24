@@ -55,9 +55,9 @@ Desiree
 * Today -
 
 Quan
-* Roadblocks -
-* Yesterday -
-* Today -
+* Roadblocks - None
+* Yesterday - Finished Project 0 and powerpoint presentation
+* Today - Lecture and trailhead badges
 
 Austin
 * Roadblocks -
@@ -87,9 +87,9 @@ Desiree
 * Today -
 
 Quan
-* Roadblocks -
-* Yesterday -
-* Today -
+* Roadblocks - None
+* Yesterday - Finished Salesforce platform basics module
+* Today - Start on Service Cloud, Data Modelling badges.
 
 Austin
 * Roadblocks -
@@ -119,9 +119,9 @@ Desiree
 * Today -
 
 Quan
-* Roadblocks -
-* Yesterday -
-* Today -
+* Roadblocks - None
+* Yesterday - Worked on service cloud badge 
+* Today - Finish all badges.
 
 Austin
 * Roadblocks -
