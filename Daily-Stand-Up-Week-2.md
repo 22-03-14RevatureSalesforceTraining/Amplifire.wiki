@@ -109,9 +109,9 @@ Sam
 * Today -
 
 Adam
-* Roadblocks -
-* Yesterday -
-* Today -
+* Roadblocks - None
+* Yesterday - Finished salesforce platform basics and data modeling badges
+* Today - Finish the rest of the assigned badges on trailhead
 
 Desiree
 * Roadblocks -
