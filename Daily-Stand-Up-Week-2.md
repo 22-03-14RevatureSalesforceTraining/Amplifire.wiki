@@ -141,9 +141,9 @@ Sam
 * Today -
 
 Adam
-* Roadblocks -
-* Yesterday -
-* Today -
+* Roadblocks - None
+* Yesterday - Finished Service Cloud and Managing Support Cases badges
+* Today - Do leads badge and identity basics badge
 
 Desiree
 * Roadblocks -
