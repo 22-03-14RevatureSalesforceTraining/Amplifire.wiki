@@ -8,9 +8,9 @@ Sam
 * Today - 
 
 Adam
-* Roadblocks - 
-* Yesterday - 
-* Today - 
+* Roadblocks - None
+* Yesterday - Did the remainder of trailhead badges, looked into project 1, made kanban board, studied
+* Today - Start Project 1
 
 Desiree
 * Roadblocks - 
