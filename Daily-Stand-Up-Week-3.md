@@ -23,9 +23,9 @@ Quan
 * Today - Start Project 1
 
 Austin
-* Roadblocks - 
-* Yesterday - 
-* Today - 
+* Roadblocks - none
+* Yesterday - reviewed for exam, looked up examples of ERD’s
+* Today - create an ERD and more badges
 
 Jordan
 * Roadblocks - 
