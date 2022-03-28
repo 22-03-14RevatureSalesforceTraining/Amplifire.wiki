@@ -1,160 +1,166 @@
-Daily Standup Monday, March 21st:
+# Team Amplifire Allstars Wiki - Week 3
+
+## Daily Standup Monday, March 28th:
+
 Sam
+* Roadblocks - 
+* Yesterday - 
+* Today - 
 
-Roadblocks -
-Yesterday - 
-Today -
 Adam
+* Roadblocks - 
+* Yesterday - 
+* Today - 
 
-Roadblocks -
-Yesterday -
-Today - 
 Desiree
+* Roadblocks - 
+* Yesterday - 
+* Today - 
 
-Roadblocks - 
-Yesterday - 
-Today - 
 Quan
+* Roadblocks - 
+* Yesterday - 
+* Today - 
 
-Roadblocks - 
-Yesterday - 
-Today - 
 Austin
+* Roadblocks - 
+* Yesterday - 
+* Today - 
 
-Roadblocks - 
-Yesterday - 
-Today - 
 Jordan
+* Roadblocks - 
+* Yesterday - 
+* Today - 
 
-Roadblocks - 
-Yesterday - 
-Today - 
 Jordan
+* Roadblocks - 
+* Yesterday - 
+* Today - 
 
-Roadblocks - 
-Yesterday - 
-Today - 
-Daily Standup Tuesday, March 22nd:
+## Daily Standup Tuesday, March 29th:
+
 Sam
+* Roadblocks -
+* Yesterday -
+* Today -
 
-Roadblocks -
-Yesterday -
-Today -
 Adam
+* Roadblocks - 
+* Yesterday - 
+* Today - 
 
-Roadblocks - 
-Yesterday - 
-Today - 
 Desiree
+* Roadblocks -
+* Yesterday -
+* Today -
 
-Roadblocks -
-Yesterday -
-Today -
 Quan
+* Roadblocks - 
+* Yesterday - 
+* Today - 
 
-Roadblocks - 
-Yesterday - 
-Today - 
 Austin
+* Roadblocks -
+* Yesterday -
+* Today -
 
-Roadblocks -
-Yesterday -
-Today -
 Jordan
+* Roadblocks -
+* Yesterday -
+* Today -
 
-Roadblocks -
-Yesterday -
-Today -
-Daily Standup Wednesday, March 23rd:
+## Daily Standup Wednesday, March 30th:
+
 Sam
+* Roadblocks -
+* Yesterday -
+* Today -
 
-Roadblocks -
-Yesterday -
-Today -
 Adam
+* Roadblocks - 
+* Yesterday - 
+* Today - 
 
-Roadblocks - 
-Yesterday - 
-Today - 
 Desiree
+* Roadblocks -
+* Yesterday -
+* Today -
 
-Roadblocks -
-Yesterday -
-Today -
 Quan
+* Roadblocks - 
+* Yesterday - 
+* Today - 
 
-Roadblocks - 
-Yesterday - 
-Today - 
 Austin
+* Roadblocks -
+* Yesterday -
+* Today -
 
-Roadblocks -
-Yesterday -
-Today -
 Jordan
+* Roadblocks -
+* Yesterday -
+* Today -
 
-Roadblocks -
-Yesterday -
-Today -
-Daily Standup Thursday, March 24th:
+## Daily Standup Thursday, March 31st:
+
 Sam
+* Roadblocks -
+* Yesterday -
+* Today -
 
-Roadblocks -
-Yesterday -
-Today -
 Adam
+* Roadblocks - 
+* Yesterday - 
+* Today - 
 
-Roadblocks - 
-Yesterday - 
-Today - 
 Desiree
+* Roadblocks -
+* Yesterday -
+* Today -
 
-Roadblocks -
-Yesterday -
-Today -
 Quan
+* Roadblocks - 
+* Yesterday - 
+* Today - 
 
-Roadblocks - 
-Yesterday - 
-Today - 
 Austin
+* Roadblocks -
+* Yesterday -
+* Today -
 
-Roadblocks -
-Yesterday -
-Today -
 Jordan
+* Roadblocks -
+* Yesterday -
+* Today -
 
-Roadblocks -
-Yesterday -
-Today -
-Daily Standup Friday, March 25st:
+## Daily Standup Friday, April 1st:
+
 Sam
+* Roadblocks -
+* Yesterday -
+* Today -
 
-Roadblocks -
-Yesterday -
-Today -
 Adam
+* Roadblocks - 
+* Yesterday - 
+* Today - 
 
-Roadblocks - 
-Yesterday - 
-Today - 
 Desiree
+* Roadblocks -
+* Yesterday -
+* Today -
 
-Roadblocks -
-Yesterday -
-Today -
 Quan
+* Roadblocks -
+* Yesterday -
+* Today -
 
-Roadblocks -
-Yesterday -
-Today -
 Austin
+* Roadblocks -
+* Yesterday -
+* Today -
 
-Roadblocks -
-Yesterday -
-Today -
 Jordan
-
-Roadblocks -
-Yesterday -
-Today -
+* Roadblocks -
+* Yesterday -
+* Today -
