@@ -13,9 +13,9 @@ Adam
 * Today - Start Project 1
 
 Desiree
-* Roadblocks - 
-* Yesterday - 
-* Today - 
+* Roadblocks - None
+* Yesterday - This weekend was my dad's funeral so I didn't do much
+* Today - Studying the past two week's materials and starting project 1
 
 Quan
 * Roadblocks - None
