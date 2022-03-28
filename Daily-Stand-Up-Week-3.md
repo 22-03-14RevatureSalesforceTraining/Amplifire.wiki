@@ -32,11 +32,6 @@ Jordan
 * Yesterday - 
 * Today - 
 
-Jordan
-* Roadblocks - 
-* Yesterday - 
-* Today - 
-
 ## Daily Standup Tuesday, March 29th:
 
 Sam
