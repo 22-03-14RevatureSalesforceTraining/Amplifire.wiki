@@ -3,9 +3,9 @@
 ## Daily Standup Monday, March 28th:
 
 Sam
-* Roadblocks - 
-* Yesterday - 
-* Today - 
+* Roadblocks - Trailhead badge1
+* Yesterday - Worked on Trailhead badge1, Studied for QC
+* Today - Create ERD, finish up badges
 
 Adam
 * Roadblocks - None
