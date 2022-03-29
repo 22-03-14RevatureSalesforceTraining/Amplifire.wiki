@@ -55,9 +55,9 @@ Quan
 * Today - 
 
 Austin
-* Roadblocks -
-* Yesterday -
-* Today -
+* Roadblocks - need to decide on a company and figure out 3 custom objects
+* Yesterday - Started ERD, finished flow builder badge
+* Today - Finish ERD, work on trailhead badges
 
 Jordan
 * Roadblocks -
