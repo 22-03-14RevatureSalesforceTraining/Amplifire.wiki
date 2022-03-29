@@ -40,9 +40,9 @@ Sam
 * Today - Finish the Quizzes, Complete ERD
 
 Adam
-* Roadblocks - 
-* Yesterday - 
-* Today - 
+* Roadblocks - None
+* Yesterday - Did Flow builder and Build a simple flow trailhead badges
+* Today - Do quizzes, complete ERD
 
 Desiree
 * Roadblocks -
