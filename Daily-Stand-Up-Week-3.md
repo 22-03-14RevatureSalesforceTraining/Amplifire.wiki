@@ -35,9 +35,9 @@ Jordan
 ## Daily Standup Tuesday, March 29th:
 
 Sam
-* Roadblocks -
-* Yesterday -
-* Today -
+* Roadblocks - None
+* Yesterday - Finished 2 Trailhead badges
+* Today - Finish the Quizzes, Complete ERD
 
 Adam
 * Roadblocks - 
