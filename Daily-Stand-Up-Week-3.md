@@ -72,9 +72,9 @@ Sam
 * Today - Work on revised ERD
 
 Adam
-* Roadblocks - 
-* Yesterday - 
-* Today - 
+* Roadblocks - None
+* Yesterday - Did quizzes, completed ERD
+* Today - Start work on project 1
 
 Desiree
 * Roadblocks -
