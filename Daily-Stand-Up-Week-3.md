@@ -67,9 +67,9 @@ Jordan
 ## Daily Standup Wednesday, March 30th:
 
 Sam
-* Roadblocks -
-* Yesterday -
-* Today -
+* Roadblocks - None
+* Yesterday - Trailhead Badge, Completed ERD, Finished Quizzes
+* Today - Work on revised ERD
 
 Adam
 * Roadblocks - 
