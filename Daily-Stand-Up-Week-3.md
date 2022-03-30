@@ -74,7 +74,7 @@ Sam
 Adam
 * Roadblocks - None
 * Yesterday - Did quizzes, completed ERD
-* Today - Start work on project 1
+* Today - Do lightning knowledge badge, Start work on project 1
 
 Desiree
 * Roadblocks -
