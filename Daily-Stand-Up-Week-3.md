@@ -77,9 +77,9 @@ Adam
 * Today - Do lightning knowledge badge, Start work on project 1
 
 Desiree
-* Roadblocks -
-* Yesterday -
-* Today -
+* Roadblocks - Struggling with understanding week 2 material and how to put the ERD together (specifically Standard & Primary Objs)
+* Yesterday - Quizzes, Trail Heads, Trying to catch up with material, Flushed out Kanban Board for Project 1, Decided on Business for Project 1
+* Today - Finish ERD, get through 1 on 1s, Try to catch up with material and trailheads, think about data model to start project 1
 
 Quan
 * Roadblocks - 
