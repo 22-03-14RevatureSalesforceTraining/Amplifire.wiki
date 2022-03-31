@@ -50,9 +50,9 @@ Desiree
 * Today -
 
 Quan
-* Roadblocks - 
-* Yesterday - 
-* Today - 
+* Roadblocks - Find software to draw ERD
+* Yesterday - Worked on some badges
+* Today - Start to work on ERD and review week 2 material for 1 on 1
 
 Austin
 * Roadblocks - need to decide on a company and figure out 3 custom objects
@@ -82,9 +82,9 @@ Desiree
 * Today - Finish ERD, get through 1 on 1s, Try to catch up with material and trailheads, think about data model to start project 1
 
 Quan
-* Roadblocks - 
-* Yesterday - 
-* Today - 
+* Roadblocks - None
+* Yesterday - Quizzes, Trailhead badges
+* Today - Complete ERD, 1 on 1, continue on project 1
 
 Austin
 * Roadblocks -
@@ -114,9 +114,9 @@ Desiree
 * Today -
 
 Quan
-* Roadblocks - 
-* Yesterday - 
-* Today - 
+* Roadblocks - None
+* Yesterday - Started project 1
+* Today - Continue working on project 1, set up project 1 on GitHub 
 
 Austin
 * Roadblocks - None
