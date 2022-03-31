@@ -99,9 +99,9 @@ Jordan
 ## Daily Standup Thursday, March 31st:
 
 Sam
-* Roadblocks -
-* Yesterday -
-* Today -
+* Roadblocks - None
+* Yesterday - Worked on p1
+* Today - Continue to work on p1, revise ERD
 
 Adam
 * Roadblocks - None
