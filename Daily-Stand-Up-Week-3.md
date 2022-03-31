@@ -119,9 +119,9 @@ Quan
 * Today - 
 
 Austin
-* Roadblocks -
-* Yesterday -
-* Today -
+* Roadblocks - None
+* Yesterday - Started project 1
+* Today - revise ERD, schedule admin test, work on project 1
 
 Jordan
 * Roadblocks -
