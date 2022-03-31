@@ -104,9 +104,9 @@ Sam
 * Today -
 
 Adam
-* Roadblocks - 
-* Yesterday - 
-* Today - 
+* Roadblocks - None
+* Yesterday - Started work on project 1
+* Today - Continue working on project 1
 
 Desiree
 * Roadblocks -
