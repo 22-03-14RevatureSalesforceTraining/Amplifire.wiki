@@ -136,9 +136,9 @@ Sam
 * Today -
 
 Adam
-* Roadblocks - 
-* Yesterday - 
-* Today - 
+* Roadblocks - Understanding the differences between page layouts and record types and how to use them
+* Yesterday - Finished trailhead badge, continued project 1
+* Today - continue project 1
 
 Desiree
 * Roadblocks -
