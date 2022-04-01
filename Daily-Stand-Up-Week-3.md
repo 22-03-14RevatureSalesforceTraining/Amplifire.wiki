@@ -151,9 +151,9 @@ Quan
 * Today -
 
 Austin
-* Roadblocks -
-* Yesterday -
-* Today -
+* Roadblocks - none
+* Yesterday - worked on project 1, started record types badge
+* Today - work on project 1
 
 Jordan
 * Roadblocks -
