@@ -1,0 +1,136 @@
+# Team Amplifire Allstars Wiki - Week 4
+
+## Daily Standup Monday, April 4th:
+
+Sam
+* Roadblocks - 
+* Yesterday - 
+* Today - 
+
+Adam
+* Roadblocks - 
+* Yesterday - 
+* Today - 
+
+Desiree
+* Roadblocks - 
+* Yesterday - 
+* Today - 
+
+Quan
+* Roadblocks - 
+* Yesterday - 
+* Today - 
+
+Austin
+* Roadblocks - 
+* Yesterday - 
+* Today - 
+
+## Daily Standup Tuesday, April 5th:
+
+Sam
+* Roadblocks - 
+* Yesterday - 
+* Today - 
+
+Adam
+* Roadblocks - 
+* Yesterday - 
+* Today - 
+
+Desiree
+* Roadblocks -
+* Yesterday -
+* Today -
+
+Quan
+* Roadblocks - 
+* Yesterday - 
+* Today - 
+
+Austin
+* Roadblocks - 
+* Yesterday - 
+* Today - 
+
+## Daily Standup Wednesday, April 6th:
+
+Sam
+* Roadblocks - 
+* Yesterday - 
+* Today - 
+
+Adam
+* Roadblocks - 
+* Yesterday - 
+* Today - 
+
+Desiree
+* Roadblocks - 
+* Yesterday - 
+* Today - 
+
+Quan
+* Roadblocks - 
+* Yesterday - 
+* Today - 
+
+Austin
+* Roadblocks -
+* Yesterday -
+* Today -
+
+## Daily Standup Thursday, April 7th:
+
+Sam
+* Roadblocks - 
+* Yesterday - 
+* Today - 
+
+Adam
+* Roadblocks - 
+* Yesterday - 
+* Today - 
+
+Desiree
+* Roadblocks -
+* Yesterday -
+* Today -
+
+Quan
+* Roadblocks - 
+* Yesterday - 
+* Today - 
+
+Austin
+* Roadblocks - 
+* Yesterday - 
+* Today - 
+
+## Daily Standup Friday, April 8th:
+
+Sam
+* Roadblocks -
+* Yesterday -
+* Today -
+
+Adam
+* Roadblocks - 
+* Yesterday - 
+* Today - 
+
+Desiree
+* Roadblocks -
+* Yesterday -
+* Today -
+
+Quan
+* Roadblocks -
+* Yesterday -
+* Today -
+
+Austin
+* Roadblocks - 
+* Yesterday - 
+* Today - 
