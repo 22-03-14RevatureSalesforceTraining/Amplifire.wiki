@@ -8,9 +8,9 @@ Sam
 * Today - 
 
 Adam
-* Roadblocks - 
-* Yesterday - 
-* Today - 
+* Roadblocks - None
+* Yesterday - Worked on project 1 over weekend
+* Today - Keep working on project 1 and study material from last week
 
 Desiree
 * Roadblocks - 
