@@ -146,9 +146,9 @@ Desiree
 * Today -
 
 Quan
-* Roadblocks -
-* Yesterday -
-* Today -
+* Roadblocks - No idea about page layout, paths
+* Yesterday - Finished trailhead badges, worked on project 1
+* Today - continue on projject 1 
 
 Austin
 * Roadblocks - none
