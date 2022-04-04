@@ -18,9 +18,9 @@ Desiree
 * Today - 
 
 Quan
-* Roadblocks - 
-* Yesterday - 
-* Today - 
+* Roadblocks - understanding oppty path and case path, quick actions
+* Yesterday - completed sales cloud, service cloud and data model parts in project 1
+* Today - keep working on project 1 
 
 Austin
 * Roadblocks - 
