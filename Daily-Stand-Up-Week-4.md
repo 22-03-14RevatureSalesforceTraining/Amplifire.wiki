@@ -3,9 +3,9 @@
 ## Daily Standup Monday, April 4th:
 
 Sam
-* Roadblocks - 
-* Yesterday - 
-* Today - 
+* Roadblocks - None
+* Yesterday - Worked on P1, Dashboard/Reports Trailhead
+* Today - Finish up working on P1 
 
 Adam
 * Roadblocks - None
