@@ -50,9 +50,9 @@ Quan
 * Today - 
 
 Austin
-* Roadblocks - 
-* Yesterday - 
-* Today - 
+* Roadblocks - case paths
+* Yesterday - worked on project 1, took focus on force practice exam
+* Today - finish project 1, practice presentation
 
 ## Daily Standup Wednesday, April 6th:
 
