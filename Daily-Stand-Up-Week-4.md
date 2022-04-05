@@ -36,7 +36,7 @@ Sam
 
 Adam
 * Roadblocks - None
-* Yesterday - Almost completed project 1
+* Yesterday - Almost completed project 1, studied on focus on force
 * Today - Finish P1 and presentation
 
 Desiree
