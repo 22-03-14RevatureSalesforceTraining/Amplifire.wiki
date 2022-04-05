@@ -30,9 +30,9 @@ Austin
 ## Daily Standup Tuesday, April 5th:
 
 Sam
-* Roadblocks - 
-* Yesterday - 
-* Today - 
+* Roadblocks - Assignment Rules
+* Yesterday - Worked on p1, took practice test
+* Today - Finish p1, work on presentation
 
 Adam
 * Roadblocks - None
