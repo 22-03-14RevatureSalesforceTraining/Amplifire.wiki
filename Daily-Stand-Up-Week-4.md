@@ -35,9 +35,9 @@ Sam
 * Today - 
 
 Adam
-* Roadblocks - 
-* Yesterday - 
-* Today - 
+* Roadblocks - None
+* Yesterday - Almost completed project 1
+* Today - Finish P1 and presentation
 
 Desiree
 * Roadblocks -
