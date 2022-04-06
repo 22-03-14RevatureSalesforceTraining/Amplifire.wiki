@@ -57,9 +57,9 @@ Austin
 ## Daily Standup Wednesday, April 6th:
 
 Sam
-* Roadblocks - 
-* Yesterday - 
-* Today - 
+* Roadblocks - Page Layouts
+* Yesterday - Worked on project 1
+* Today - Present project
 
 Adam
 * Roadblocks - 
