@@ -84,9 +84,9 @@ Austin
 ## Daily Standup Thursday, April 7th:
 
 Sam
-* Roadblocks - 
-* Yesterday - 
-* Today - 
+* Roadblocks - None
+* Yesterday - Presented p1, Studied
+* Today - Keep studying for the admin exam
 
 Adam
 * Roadblocks - None
