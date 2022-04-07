@@ -62,9 +62,9 @@ Sam
 * Today - Present project
 
 Adam
-* Roadblocks - 
-* Yesterday - 
-* Today - 
+* Roadblocks - None
+* Yesterday - Finished Project 1
+* Today - Present Project and study for exam
 
 Desiree
 * Roadblocks - 
@@ -89,9 +89,9 @@ Sam
 * Today - 
 
 Adam
-* Roadblocks - 
-* Yesterday - 
-* Today - 
+* Roadblocks - None
+* Yesterday - Presented project and studied for exam
+* Today - Keep studying for exam
 
 Desiree
 * Roadblocks -
