@@ -111,9 +111,9 @@ Austin
 ## Daily Standup Friday, April 8th:
 
 Sam
-* Roadblocks -
-* Yesterday -
-* Today -
+* Roadblocks - None 
+* Yesterday - Revised P1, Studied
+* Today - Keep Studying
 
 Adam
 * Roadblocks - 
