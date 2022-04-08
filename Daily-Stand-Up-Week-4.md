@@ -116,9 +116,9 @@ Sam
 * Today - Keep Studying
 
 Adam
-* Roadblocks - 
-* Yesterday - 
-* Today - 
+* Roadblocks - None
+* Yesterday - Studied
+* Today - Study more, finish another practice exam
 
 Desiree
 * Roadblocks -
