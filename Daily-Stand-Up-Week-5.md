@@ -23,9 +23,9 @@ Quan
 * Today - 
 
 Austin
-* Roadblocks - 
-* Yesterday - 
-* Today - 
+* Roadblocks - None
+* Yesterday - studied for admin exam and worked on P1
+* Today - complete trailhead
 
 ## Daily Standup Tuesday, April 12th:
 
