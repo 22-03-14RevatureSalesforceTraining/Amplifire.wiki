@@ -3,9 +3,9 @@
 ## Daily Standup Monday, April 11th:
 
 Sam
-* Roadblocks - 
-* Yesterday - 
-* Today - 
+* Roadblocks - Screen Flow 
+* Yesterday - Finished p1, Took Salesforce Admin Exam 
+* Today - Begin Apex learning
 
 Adam
 * Roadblocks - None
