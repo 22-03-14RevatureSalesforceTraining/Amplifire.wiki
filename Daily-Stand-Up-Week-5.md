@@ -8,9 +8,9 @@ Sam
 * Today - 
 
 Adam
-* Roadblocks - 
-* Yesterday - 
-* Today - 
+* Roadblocks - None
+* Yesterday - Took ADM exam
+* Today - tbd
 
 Desiree
 * Roadblocks - 
