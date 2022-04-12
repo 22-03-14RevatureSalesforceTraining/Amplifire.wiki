@@ -30,9 +30,9 @@ Austin
 ## Daily Standup Tuesday, April 12th:
 
 Sam
-* Roadblocks - 
-* Yesterday - 
-* Today - 
+* Roadblocks - None
+* Yesterday - Began Apex training
+* Today - Continue with Apex training
 
 Adam
 * Roadblocks - 
