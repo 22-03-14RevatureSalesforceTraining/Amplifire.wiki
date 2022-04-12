@@ -13,9 +13,9 @@ Adam
 * Today - tbd
 
 Desiree
-* Roadblocks - 
-* Yesterday - 
-* Today - 
+* Roadblocks - None
+* Yesterday - Finished project 1 (retake)
+* Today - Plan to stay caught up with Apex
 
 Quan
 * Roadblocks - 
@@ -40,9 +40,9 @@ Adam
 * Today - 
 
 Desiree
-* Roadblocks -
-* Yesterday -
-* Today -
+* Roadblocks - Error with deploying VS code to the trailhead playground
+* Yesterday - Reviewed notes fixed error with deploying vs code to the trailhead playground
+* Today - Review notes and complete any assigned work
 
 Quan
 * Roadblocks - 
