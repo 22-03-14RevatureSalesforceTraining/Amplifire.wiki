@@ -45,9 +45,9 @@ Desiree
 * Today -
 
 Quan
-* Roadblocks - 
-* Yesterday - 
-* Today - 
+* Roadblocks - None
+* Yesterday - Work on project 1
+* Today - Finish project 1 
 
 Austin
 * Roadblocks - case paths
@@ -72,9 +72,9 @@ Desiree
 * Today - 
 
 Quan
-* Roadblocks - 
-* Yesterday - 
-* Today - 
+* Roadblocks - None
+* Yesterday - Finished Project 1
+* Today - Present project 1
 
 Austin
 * Roadblocks -
@@ -99,9 +99,9 @@ Desiree
 * Today -
 
 Quan
-* Roadblocks - 
-* Yesterday - 
-* Today - 
+* Roadblocks - None
+* Yesterday - Presented project 1 
+* Today - Study for ADM cert
 
 Austin
 * Roadblocks - 
@@ -126,9 +126,9 @@ Desiree
 * Today -
 
 Quan
-* Roadblocks -
-* Yesterday -
-* Today -
+* Roadblocks - None
+* Yesterday - Studied for ADM cert
+* Today - Study for ADM cert
 
 Austin
 * Roadblocks - 
