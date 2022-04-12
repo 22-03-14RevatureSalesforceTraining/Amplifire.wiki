@@ -18,9 +18,9 @@ Desiree
 * Today - Plan to stay caught up with Apex
 
 Quan
-* Roadblocks - 
-* Yesterday - 
-* Today - 
+* Roadblocks - None
+* Yesterday - Finished admin cert exam 
+* Today - TBD
 
 Austin
 * Roadblocks - None
