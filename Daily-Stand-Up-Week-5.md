@@ -57,9 +57,9 @@ Austin
 ## Daily Standup Wednesday, April 13th:
 
 Sam
-* Roadblocks - 
-* Yesterday - 
-* Today - 
+* Roadblocks - None
+* Yesterday - Reviewed lectures on APEX
+* Today - Continue learning APEX
 
 Adam
 * Roadblocks - 
