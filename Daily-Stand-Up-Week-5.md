@@ -84,9 +84,9 @@ Austin
 ## Daily Standup Thursday, April 14th:
 
 Sam
-* Roadblocks - 
-* Yesterday - 
-* Today - 
+* Roadblocks - None
+* Yesterday - Worked on Trailhead
+* Today - Continue working on Trailhead
 
 Adam
 * Roadblocks - 
