@@ -111,9 +111,9 @@ Austin
 ## Daily Standup Friday, April 15th:
 
 Sam
-* Roadblocks - 
-* Yesterday - 
-* Today - 
+* Roadblocks - None
+* Yesterday - Looked at Specs for project
+* Today - Begin working on project
 
 Adam
 * Roadblocks - 
