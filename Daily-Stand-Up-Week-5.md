@@ -111,14 +111,14 @@ Austin
 ## Daily Standup Friday, April 15th:
 
 Sam
-* Roadblocks - None
-* Yesterday - Looked at Specs for project
-* Today - Begin working on project
-
-Adam
 * Roadblocks - 
 * Yesterday - 
 * Today - 
+
+Adam
+* Roadblocks - None
+* Yesterday - Did page layouts on project 2, worked on the trailhead
+* Today - Start portfolio, keep working on project 2
 
 Desiree
 * Roadblocks -
