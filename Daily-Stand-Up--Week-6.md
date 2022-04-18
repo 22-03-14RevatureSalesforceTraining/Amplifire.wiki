@@ -8,9 +8,9 @@ Today - None
 
 Adam
 
-Roadblocks - 
-Yesterday - 
-Today - 
+Roadblocks - None
+Yesterday - Studied
+Today - Study, work on p2
 
 Desiree
 
