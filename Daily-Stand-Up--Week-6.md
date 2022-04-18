@@ -2,9 +2,9 @@
 
 Sam
 
-Roadblocks - 
-Yesterday - 
-Today - 
+Roadblocks - None
+Yesterday - None
+Today - None
 
 Adam
 
