@@ -34,9 +34,9 @@ Today -
 
 Sam
 
-Roadblocks - 
-Yesterday - 
-Today - 
+Roadblocks - None
+Yesterday - Completed Trailhead, Studied for Admin retake
+Today - Continue studying for admin retake
 
 Adam
 
