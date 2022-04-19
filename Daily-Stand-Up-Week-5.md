@@ -45,9 +45,9 @@ Desiree
 * Today - Review notes and complete any assigned work
 
 Quan
-* Roadblocks - 
-* Yesterday - 
-* Today - 
+* Roadblocks - None
+* Yesterday - Completed trailhead badges
+* Today - Learn new material and finish assigned works.
 
 Austin
 * Roadblocks - 
@@ -72,9 +72,9 @@ Desiree
 * Today - 
 
 Quan
-* Roadblocks - 
-* Yesterday - 
-* Today - 
+* Roadblocks - None
+* Yesterday - Review APEX concepts
+* Today - Learn more Apex 
 
 Austin
 * Roadblocks -
@@ -99,9 +99,9 @@ Desiree
 * Today -
 
 Quan
-* Roadblocks - 
-* Yesterday - 
-* Today - 
+* Roadblocks - None
+* Yesterday - Review APEX
+* Today - Learn more APEX and discuss Project 2.
 
 Austin
 * Roadblocks - 
@@ -126,9 +126,9 @@ Desiree
 * Today -
 
 Quan
-* Roadblocks -
-* Yesterday -
-* Today -
+* Roadblocks - None
+* Yesterday - Did some research for Project 2, completed some trailheads
+* Today - Learn more APEX, work on project 2
 
 Austin
 * Roadblocks - 
