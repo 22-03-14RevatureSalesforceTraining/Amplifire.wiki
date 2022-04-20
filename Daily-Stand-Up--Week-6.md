@@ -66,9 +66,9 @@ Today -
 
 Sam
 
-Roadblocks - 
-Yesterday - 
-Today - 
+Roadblocks - None
+Yesterday - Studied for ADM re-take, Set Org Level/Record Level Security
+Today - Continue studying for the ADM re-take
 
 Adam
 
