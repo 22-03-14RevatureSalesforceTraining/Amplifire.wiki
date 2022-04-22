@@ -130,9 +130,9 @@ Today -
 
 Sam
 
-Roadblocks - 
-Yesterday - 
-Today - 
+Roadblocks - None 
+Yesterday - Studied for Exam
+Today - Create Trigger, Other KanBan to-do's
 
 Adam
 
